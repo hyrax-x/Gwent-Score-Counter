@@ -1,5 +1,6 @@
 import { useState } from "react";
 import "./App.css";
+import { InnerTextShadowSvg } from "./components/InnerTextShadowSvg.tsx";
 
 function App() {
   return (

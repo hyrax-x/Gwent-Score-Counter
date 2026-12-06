@@ -1,39 +1,77 @@
-.f-cinzel-deco {
-  font-family: "Cinzel Decorative", serif;
-  font-weight: 700;
-}
-.f-cinzel,
-h1,
-h2,
-h3 {
-  font-family: "Cinzel", serif;
-  font-weight: 700;
-}
-.f-inter,
-body {
-  font-family: "Inter", sans-serif;
-  font-weight: 400;
-}
-.semi-bold {
-  font-weight: 600;
-}
-.bold,
-strong {
-  font-weight: 700;
-}
-.light-italic {
-  font-weight: 300;
-  font-style: italic;
-}
-
 :root {
+  /* color styles */
   --gold: #bcb171;
   --paper: #d9ccaf;
   --charcoal: #17191a;
   --stone: #5d5f5e;
   --wood-dark: #2c1509;
   --wood: #5f2d13;
-  --shadow: 1px 2px 4px rgb(0 0 0 / 75%);
+  --gradient-wood: linear-gradient(
+    180deg,
+    var(--wood-dark) 0%,
+    var(--wood) 50%,
+    var(--wood-dark) 100%
+  );
+
+  /* Effect styles */
+  --shadow-drop: 0.063rem 0.125rem 0.25rem rgb(0 0 0 / 75%);
+  --shadow-3d: url(#score-3d-effect);
+
+  /* Fonts styles */
+  --font-cinzel: normal 700 1.875rem/normal "Cinzel", serif;
+  --font-cinzel-deco-64: normal 700 4rem/normal "Cinzel Decorative", serif;
+  --font-cinzel-deco-32: normal 700 2rem/normal "Cinzel Decorative", serif;
+  --font-cinzel-deco-24: normal 700 1.5rem/normal "Cinzel Decorative", serif;
+  --font-inter-12: normal 400 0.75rem/normal "Inter", sans-serif;
+  --font-inter-16: normal 700 1rem/normal "Inter", sans-serif;
+  --font-inter-9: normal 300 0.563rem/normal "Inter", sans-serif;
+}
+
+/* Text styles */
+.text-title,
+h1,
+h2,
+h3 {
+  font: var(--font-cinzel);
+  color: var(--gold);
+  filter: var(--shadow-3d);
+}
+.text-score-64 {
+  font: var(--font-cinzel-deco-64);
+  color: var(--gold);
+  filter: var(--shadow-3d);
+}
+.text-score-32 {
+  font: var(--font-cinzel-deco-32);
+  color: var(--gold);
+  filter: var(--shadow-3d);
+}
+.text-score-24 {
+  font: var(--font-cinzel-deco-24);
+  color: var(--gold);
+  filter: var(--shadow-3d);
+}
+.text-body,
+body {
+  font: var(--font-inter-12);
+}
+.text-body-bold,
+strong,
+b {
+  font: var(--font-inter-16);
+}
+.text-body-sub {
+  font: var(--font-inter-9);
+  font-style: italic;
+}
+.text-color-gold {
+  color: var(--gold);
+}
+.text-color-paper {
+  color: var(--paper);
+}
+.text-color-stone {
+  color: var(--stone);
 }
 
 :root {
