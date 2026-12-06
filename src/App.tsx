@@ -17,6 +17,13 @@ function App() {
           scoreSiege={10}
         />
         <h1 className="txt-title">Gwent</h1>
+        <button
+          className={opponentView ? "toggle active" : "toggle"}
+          onClick={() => setOpponentView((value) => !value)}
+        >
+          Opponent View
+          {/* <Icon name={opponentView ? "checked" : "unchecked"} /> */}
+        </button>
       </main>
 
       <InnerTextShadowSvg />
